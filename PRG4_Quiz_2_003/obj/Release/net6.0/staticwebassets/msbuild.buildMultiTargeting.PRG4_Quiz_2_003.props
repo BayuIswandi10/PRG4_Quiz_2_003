@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\PRG4_Quiz_2_003.props" />
+</Project>

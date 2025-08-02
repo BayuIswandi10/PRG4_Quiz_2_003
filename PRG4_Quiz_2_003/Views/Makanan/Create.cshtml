@@ -1,0 +1,66 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model PRG4_Quiz_2_003.Models.MakananModel
+@{
+    ViewData["Title"] = "Tambah Makanan";
+}
+<div class="content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h4 class="card-title">Tambah Makanan</h4>
+                    </div>
+                    <div class="card-body">
+                        <form asp-controller="Makanan" asp-action="Create" method="post">
+                            <div class="form-group">
+                                <label asp-for="nama" class="control-label">nama</label>
+                                <input asp-for="nama" class="form-control" />
+                                <span asp-validation-for="nama" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <label asp-for="jenis" class="control-label">Jenis Makanan</label>
+                                <div>
+                                    <label class="radio-inline">
+                                        <input asp-for="jenis" type="radio" value="Makanan Berat" /> Makanan Berat
+                                    </label>
+                                    <label class="radio-inline">
+                                        <input asp-for="jenis" type="radio" value="Makanan Ringan" /> Makanan Ringan
+                                    </label>
+                                </div>
+                                <span asp-validation-for="jenis" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <label asp-for="tglproduksi" class="control-label">tglproduksi</label>
+                                <input asp-for="tglproduksi" class="form-control" />
+                                <span asp-validation-for="tglproduksi" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <label asp-for="tglkadaluarsa" class="control-label">tglkadaluarsa</label>
+                                <input asp-for="tglkadaluarsa" class="form-control" />
+                                <span asp-validation-for="tglkadaluarsa" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <label asp-for="stok" class="control-label">stok</label>
+                                <input asp-for="stok" class="form-control" />
+                                <span asp-validation-for="stok" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <label asp-for="harga" class="control-label">harga</label>
+                                <input asp-for="harga" class="form-control" />
+                                <span asp-validation-for="harga" class="text-danger"></span>
+                            </div>
+
+                            <br />
+                            <div class="form-group">
+                                <button type="submit" class="btn btn-primary">Simpan</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

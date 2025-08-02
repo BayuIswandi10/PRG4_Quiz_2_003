@@ -1,0 +1,14 @@
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\PRG4_Quiz_2_003.exe
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\appsettings.Development.json
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\appsettings.json
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\PRG4_Quiz_2_003.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\PRG4_Quiz_2_003.deps.json
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\PRG4_Quiz_2_003.runtimeconfig.json
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\PRG4_Quiz_2_003.pdb
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\Newtonsoft.Json.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\System.Data.SqlClient.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\runtimes\win-arm64\native\sni.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\runtimes\win-x64\native\sni.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\runtimes\win-x86\native\sni.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 7\PRG4_Quiz_2_003\PRG4_Quiz_2_003\obj\Release\net6.0\PubTmp\Out\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
